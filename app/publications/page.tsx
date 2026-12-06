@@ -14,7 +14,7 @@ export default function PublicationsPage() {
       <PageIntro
         eyebrow="Research output"
         title="Publications"
-        description="Peer-reviewed articles, perspectives, and current preprints across scientific language models, materials science, computer vision, and apparel engineering."
+        description="Journal articles, workshop papers, and perspectives across scientific language models, materials science, computer vision, and apparel engineering."
         action={
           <a
             className="inline-link"

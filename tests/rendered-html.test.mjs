@@ -34,15 +34,22 @@ test("server-renders the compact homepage", async () => {
     /<title>Lei Ge \(雷鸽\) — Scientific AI × Computational Fashion/,
   );
   assert.match(html, /Lei Ge \(雷鸽\)/);
-  assert.match(html, /PhD Candidate in Design Engineering/);
-  assert.match(html, /LLM interpretability/);
-  assert.match(html, /agentic systems/);
+  assert.match(html, /Postdoctoral Research Associate in AI for Materials Science/);
+  assert.match(html, /80% FTE/);
+  assert.match(html, /20% FTE/);
+  assert.match(html, /passed my viva with no corrections/);
+  assert.match(html, /LLM alignment and interpretability/);
+  assert.match(html, /LLM agents for scientific discovery/);
   assert.match(html, /Research highlights/);
   assert.match(html, /Selected publications/);
   assert.match(html, /Computational fashion/);
   assert.match(html, /Deep Matters: Foundations/);
-  assert.match(html, /7 recent updates/);
-  assert.match(html, /invited to give a keynote at AIMET in Mechelen/);
+  assert.match(html, /10 recent updates/);
+  assert.match(html, /gave a keynote at AIMET in Mechelen/);
+  assert.match(html, /Elicitation Matters was accepted as a poster/);
+  assert.match(html, /26 Nov 2026/);
+  assert.match(html, /11 Oct 2026/);
+  assert.match(html, /doi\.org\/10\.1002\/advs\.78012/);
   assert.match(html, /spotlight presentation at the NeurIPS AI for Science Workshop/);
   assert.match(html, /29 Sep 2026/);
   assert.match(html, /6 May 2026/);
@@ -71,7 +78,7 @@ test("server-renders all dedicated profile pages", async () => {
   const routes = [
     ["/projects", /Scientific AI/],
     ["/publications", /Talks &amp; posters/],
-    ["/cv", /Current appointments/],
+    ["/cv", /Selected research/],
     ["/life", /I&#x27;m a Dive Master\./],
   ];
 
@@ -89,6 +96,9 @@ test("server-renders all dedicated profile pages", async () => {
       );
     }
     if (pathname === "/cv") {
+      assert.match(html, /Structured Knowledge, Surrogate Beliefs/);
+      assert.match(html, /Co-supervised three MSc projects/);
+      assert.match(html, /\/Lei-Ge-CV\.pdf/);
       assert.match(html, /Lee Family Scholarship/);
       assert.match(html, /Istituto Marangoni · Milan, Italy/);
       assert.match(html, /Journal reviewer/);
@@ -98,6 +108,11 @@ test("server-renders all dedicated profile pages", async () => {
         html,
         /researchgate\.net\/publication\/378395439_Review_of_digital_pattern-making_technology_in_garment_production/,
       );
+    }
+    if (pathname === "/publications") {
+      assert.match(html, /Verification in the Age of AI Scientists/);
+      assert.match(html, /Talking to Your Microstructure/);
+      assert.match(html, /Textile Research Journal, 93\(11–12\), 2833–2848/);
     }
     if (pathname === "/life") {
       assert.match(html, /Open water/);

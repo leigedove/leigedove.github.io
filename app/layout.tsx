@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s · Lei Ge (雷鸽)",
   },
   description:
-    "Lei Ge (雷鸽) is a PhD candidate at Imperial College London working on large language model interpretability, agentic systems, and computational fashion.",
+    "Lei Ge (雷鸽) is a Postdoctoral Research Associate at Imperial College London studying LLM alignment and interpretability and building agents for scientific discovery.",
   authors: [{ name: "Lei Ge (雷鸽)" }],
   keywords: [
     "Lei Ge",
@@ -34,6 +34,7 @@ export const metadata: Metadata = {
     "AI for science",
     "materials science",
     "interpretable AI",
+    "LLM alignment",
     "computational fashion",
     "diving",
     "creative practice",
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Lei Ge (雷鸽) — Scientific AI × Computational Fashion",
     description:
-      "Scientific AI, computational fashion, and a life spent making things by hand.",
+      "LLM alignment, interpretability, and agents for scientific discovery.",
     images: [
       {
         url: `${siteBasePath}/og-life.png`,
@@ -61,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Lei Ge (雷鸽) — Scientific AI × Computational Fashion",
     description:
-      "Scientific AI, computational fashion, and a life spent making things by hand.",
+      "LLM alignment, interpretability, and agents for scientific discovery.",
     images: [`${siteBasePath}/og-life.png`],
   },
 };

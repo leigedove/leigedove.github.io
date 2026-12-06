@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "CV",
   description:
-    "Curriculum vitae of Lei Ge, PhD candidate at Imperial College London.",
+    "Curriculum vitae of Lei Ge, Postdoctoral Research Associate at Imperial College London.",
 };
 
 function CvSection({
@@ -90,11 +90,11 @@ export default function CvPage() {
         title="Lei Ge (雷鸽)"
         description={
           <>
-            PhD Candidate in Design Engineering at{" "}
+            Postdoctoral Research Associate in AI for Materials Science at{" "}
             <a href={links.imperial} target="_blank" rel="noreferrer">
               Imperial College London
             </a>{" "}
-            · LLM Machine Learning Engineer at{" "}
+            · LLM Machine Learning Engineer (20% FTE) at{" "}
             <a href={links.polaron} target="_blank" rel="noreferrer">
               Polaron
             </a>{" "}
@@ -121,33 +121,32 @@ export default function CvPage() {
             </a>
           </div>
           <nav aria-label="CV sections">
-            <a href="#appointments">Appointments</a>
+            <a href="#appointments">Experience</a>
             <a href="#education">Education</a>
             <a href="#research">Research</a>
             <a href="#publications">Publications</a>
             <a href="#presentations">Presentations</a>
             <a href="#service">Service</a>
-            <a href="#industry">Industry</a>
           </nav>
           <div>
             <span>Research interests</span>
             <p>
-              Large language models · AI for materials science · LLM agents ·
-              Interpretable AI · Computational fashion
+              LLM alignment · Interpretability · Uncertainty · LLM agents ·
+              AI for materials science
             </p>
           </div>
         </aside>
 
         <div className="cv-content">
-          <CvSection id="appointments" number="01" title="Current appointments">
-            <TimelineEntries entries={appointments} />
+          <CvSection id="appointments" number="01" title="Experience">
+            <TimelineEntries entries={[...appointments, ...industry]} />
           </CvSection>
 
           <CvSection id="education" number="02" title="Education">
             <TimelineEntries entries={education} />
           </CvSection>
 
-          <CvSection id="research" number="03" title="Research experience">
+          <CvSection id="research" number="03" title="Selected research">
             <div className="cv-research-list">
               {research.map((project) => (
                 <article key={project.number}>
@@ -242,10 +241,6 @@ export default function CvPage() {
                 {reviewVenues.at(-1)}.
               </p>
             </div>
-          </CvSection>
-
-          <CvSection id="industry" number="07" title="Industry experience">
-            <TimelineEntries entries={industry} />
           </CvSection>
         </div>
       </div>

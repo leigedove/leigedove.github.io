@@ -12,20 +12,43 @@ export const links = {
   marangoni: "https://www.istitutomarangoni.com/en",
 };
 
+const verificationWorkshop = "https://ai4sciencecommunity.github.io/neurips26.html";
+const batteryPaper = "https://doi.org/10.1002/advs.78012";
+const elicitationPaper = "https://arxiv.org/abs/2605.04764";
+const verifiedWorkshopName = "NeurIPS 2026 Workshop on AI for Science: Verification in the Age of AI Scientists";
+const elicitationTitle =
+  "Elicitation Matters: How Prompts and Query Protocols Shape LLM Surrogates under Sparse Observations";
+const deepMattersTitle = "Talking to Your Microstructure: AI Agents for Materials Analysis";
+
 export const news = [
   {
+    date: "Dec 2026",
+    text: "Elicitation Matters was accepted as a poster at the NeurIPS 2026 AI for Science Workshop in Sydney.",
+    href: verificationWorkshop,
+  },
+  {
+    date: "26 Nov 2026",
+    text: "I gave the closing keynote at Deep Matters: Agents for Science in London.",
+    href: "https://luma.com/ba7msl9f",
+  },
+  {
+    date: "11 Oct 2026",
+    text: "Our paper on LLM-generated search spaces for battery fast charging was published in Advanced Science.",
+    href: batteryPaper,
+  },
+  {
     date: "29 Sep 2026",
-    text: "I was invited to give a keynote at AIMET in Mechelen, Belgium.",
+    text: "I gave a keynote at AIMET in Mechelen, Belgium.",
     href: "https://aimet.be/preliminary-programme/",
   },
   {
     date: "6 May 2026",
     text: "We released a new paper on how prompts and query protocols shape LLM surrogates when data are scarce.",
-    href: "https://arxiv.org/abs/2605.04764",
+    href: elicitationPaper,
   },
   {
     date: "14 Jan 2026",
-    text: "We released a paper on using LLM agents to design fast-charging battery protocols.",
+    text: "We released our study on using LLMs to design fast-charging battery protocols.",
     href: "https://arxiv.org/abs/2601.09626",
   },
   {
@@ -56,7 +79,7 @@ export const research = [
     year: "2026",
     title: "LLM surrogate belief under sparse observations",
     description:
-      "I study how language models behave as surrogate models in low-data optimization. The work shows that prompt design and query protocol are core components of surrogate specification, shaping uncertainty, belief updating, and downstream scientific decisions.",
+      "I compare pointwise and joint queries to see how language models make predictions from sparse data. Prompt wording and query order change the uncertainty models express and the decisions they make in Bayesian optimization.",
     tags: ["LLM surrogates", "Bayesian optimization", "Reliability"],
     output: "P1",
     paperIds: ["P1"],
@@ -67,10 +90,10 @@ export const research = [
   },
   {
     number: "02",
-    year: "2025",
+    year: "2025–26",
     title: "LLM-guided optimization for battery charging protocols",
     description:
-      "I develop LLM agents for battery fast-charging optimization. The agents expand protocol search beyond fixed human parameterizations, incorporate natural-language safety constraints, and operate in expensive, slow-feedback scientific settings.",
+      "I developed feedback-driven LLM agents that generate executable battery charging policies and search beyond fixed parameterizations. In simulation, the resulting policies improved final battery state of health by about 4.2% over the constant-current baseline.",
     tags: ["Battery science", "Agents", "Optimization"],
     output: "P2",
     paperIds: ["P2"],
@@ -114,8 +137,8 @@ export const research = [
     description:
       "I developed computer-vision methods for mapping flexible garment surfaces and translating 3D shape information into structured representations for apparel development.",
     tags: ["Computer vision", "3D pattern-making", "Garments"],
-    output: "P5 · P7",
-    paperIds: ["P5", "P7"],
+    output: "P5 · P6",
+    paperIds: ["P5", "P6"],
     image: `${siteBasePath}/projects/garment-mapping.png`,
     imageAlt:
       "A draped fabric surface mapped with computer vision points into flat garment patterns",
@@ -142,8 +165,8 @@ export const research = [
     description:
       "I investigated computational approaches to garment pattern-making that reduce waste while preserving fit, function, manufacturability, and design intent.",
     tags: ["Zero waste", "Sustainability", "Pattern-making"],
-    output: "P8",
-    paperIds: ["P8"],
+    output: "P7 · P8",
+    paperIds: ["P7", "P8"],
     image: `${siteBasePath}/projects/zero-waste-fashion.png`,
     imageAlt:
       "Interlocking zero-waste garment pattern pieces beside an assembled jacket",
@@ -155,22 +178,21 @@ export const publications = [
   {
     id: "P1",
     year: "2026",
-    title:
-      "Elicitation Matters: How Prompts and Query Protocols Shape LLM Surrogates under Sparse Observations",
+    title: elicitationTitle,
     authors: "Lei Ge, Samuel J. Cooper",
-    venue: "arXiv:2605.04764",
-    href: "https://arxiv.org/abs/2605.04764",
-    type: "Preprint",
+    venue: verifiedWorkshopName,
+    href: elicitationPaper,
+    type: "Workshop paper",
   },
   {
     id: "P2",
     year: "2026",
     title:
-      "From Prompt to Protocol: Fast Charging Batteries with Large Language Models",
-    authors: "Lei Ge, Ferran B. Planella, Stephen G. Baird, Samuel J. Cooper",
-    venue: "arXiv:2601.09626",
-    href: "https://arxiv.org/abs/2601.09626",
-    type: "Preprint",
+      "LLMs as Representation Generators for Gradient-Free Scientific Optimization: A Case Study in Battery Fast Charging",
+    authors: "Lei Ge, Ferran Brosa Planella, Sterling G. Baird, Samuel J. Cooper",
+    venue: "Advanced Science, e78012",
+    href: batteryPaper,
+    type: "Journal article",
   },
   {
     id: "P3",
@@ -197,7 +219,7 @@ export const publications = [
     title:
       "A Vision-Based Approach to Mapping Flexible Objects for Garment Development",
     authors: "Lei Ge, Xiaohui Li",
-    venue: "Textile Research Journal, 93(15–16), 3381–3395",
+    venue: "Textile Research Journal, 93(11–12), 2833–2848",
     href: "https://journals.sagepub.com/doi/10.1177/00405175221149212",
     type: "Journal article",
   },
@@ -234,6 +256,20 @@ export const publications = [
 
 export const talks = [
   {
+    id: "T9",
+    year: "2026",
+    title: deepMattersTitle,
+    event: "Deep Matters: Agents for Science, London, UK",
+    type: "Keynote",
+  },
+  {
+    id: "T10",
+    year: "2026",
+    title: elicitationTitle,
+    event: `${verifiedWorkshopName}, Sydney, Australia`,
+    type: "Poster",
+  },
+  {
     id: "T1",
     year: "2026",
     title:
@@ -246,7 +282,7 @@ export const talks = [
     year: "2025",
     title:
       "Do Llamas See the Periodic Table in 3D? Geometry and Layerwise Representations",
-    event: "NeurIPS AI for Science Workshop, San Diego, USA",
+    event: "NeurIPS 2025 AI for Science Workshop, San Diego, USA",
     type: "Spotlight",
   },
   {
@@ -298,35 +334,39 @@ export const talks = [
 
 export const appointments = [
   {
-    date: "Aug 2023 – Sep 2026 (expected)",
+    date: "Sep 2026 – Present",
     place: "Imperial College London · London, UK",
     href: links.imperial,
-    role: "PhD Candidate in Design Engineering",
+    role: "Postdoctoral Research Associate in AI for Materials Science · 80% FTE",
     details: [
-      "Research on LLMs for materials science, interpretable AI, and agentic systems.",
-      "Supervisor: Dr Samuel J. Cooper.",
+      "Studying how preference-based training transfers unintended behaviours between language models.",
+      "Developing LLM agents that discover interpretable algorithms for engineering planning.",
     ],
   },
   {
     date: "Jun 2025 – Present",
     place: "Polaron · London, UK",
     href: links.polaron,
-    role: "LLM Machine Learning Engineer · Part-time",
+    role: "LLM Machine Learning Engineer · 20% FTE",
     details: [
-      "Leading the development of an LLM agent platform that bridges research and real-world deployment.",
+      "Leading development of a production AI scientist platform for multi-step scientific and engineering workflows.",
+      "Built Model Context Protocol (MCP) integrations and the agent runtime for tool use, retrieval, human approvals, sandboxed code execution, and resumable workflows.",
+      "Developed automated benchmarks for evaluating agent behaviour.",
     ],
   },
 ];
 
 export const education = [
   {
-    date: "2023 – 2026 (expected)",
+    date: "2023 – 2026",
     place: "Imperial College London · London, UK",
     href: links.imperial,
     role: "PhD in Design Engineering",
     details: [
-      "Research focus: LLMs for science, LLM agents, and AI interpretability.",
-      "Lee Family Scholarship, a full scholarship awarded to 1–2 top Chinese candidates annually.",
+      "Thesis: Large Language Models for Materials Science: Structured Knowledge, Surrogate Beliefs, and Feedback-Driven Optimisation.",
+      "Supervisor: Samuel J. Cooper.",
+      "Viva outcome: Pass with no corrections.",
+      "Lee Family Scholarship (full doctoral scholarship awarded annually to 1–2 Chinese candidates).",
     ],
   },
   {
@@ -362,18 +402,6 @@ export const education = [
 ];
 
 export const industry = [
-  {
-    date: "Jun 2025 – Present",
-    place: "Polaron · London, UK",
-    href: links.polaron,
-    role: "LLM Machine Learning Engineer · Part-time",
-    details: [
-      "Built a production-oriented LLM orchestration service with FastAPI, LangGraph, and AWS Bedrock for natural-language control of internal workflows.",
-      "Designed multi-turn dialogue, streaming, tool execution loops, interruption and resume flows, and failure-recovery guardrails.",
-      "Implemented typed tool contracts, approval-aware workflow actions, sandboxed code execution, artifact handling, and retrieval over product documentation.",
-      "Added Redis, Postgres, and S3-backed persistence, checkpointing, audit logging, redacted tracing, readiness checks, and benchmark coverage.",
-    ],
-  },
   {
     date: "Dec 2022 – Mar 2023",
     place: "Target · Shanghai, China",
@@ -412,7 +440,15 @@ export const industry = [
 
 export const academicService = [
   {
-    date: "2025",
+    date: "2026",
+    title: "MSc project co-supervision",
+    place: "Imperial College London · London, UK",
+    details: [
+      "Co-supervised three MSc projects on AI for education, communication, and academic misconduct detection.",
+    ],
+  },
+  {
+    date: "Nov 2025",
     title: "Co-organizer & Speaker · Deep Matters: Foundations",
     place: "Google Cloud Startup Hub · London, UK",
     details: [

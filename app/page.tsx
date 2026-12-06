@@ -16,25 +16,28 @@ export default function Home() {
           <p className="eyebrow-label">Hello, I&apos;m</p>
           <h1>Lei Ge (雷鸽)</h1>
           <p className="profile-role">
-            PhD Candidate in Design Engineering
+            Postdoctoral Research Associate in AI for Materials Science
             <br />
             Imperial College London
           </p>
           <p className="profile-summary">
-            I am a PhD candidate at{" "}
+            I am a Postdoctoral Research Associate in AI for Materials Science
+            (80% FTE) at{" "}
             <a href={links.imperial} target="_blank" rel="noreferrer">
               Imperial College London
             </a>
-            , expecting to graduate in 2026, and a part-time LLM Machine
-            Learning Engineer at{" "}
+            {" "}and an LLM Machine Learning Engineer (20% FTE) at{" "}
             <a href={links.polaron} target="_blank" rel="noreferrer">
               Polaron
             </a>
-            . My research focuses on <strong>LLM interpretability</strong> and{" "}
-            <strong>agentic systems</strong>. Before my PhD, I studied fashion
-            design and engineering and researched AI for garment structure
-            design. That engineering background continues to shape how I think
-            about computation, geometry, and the physical world.
+            . I study how training and prompting shape what language models
+            represent, predict, and do. My work spans{" "}
+            <strong>LLM alignment and interpretability</strong>, uncertainty,
+            and <strong>LLM agents for scientific discovery</strong>. At Polaron
+            I lead development of an agent platform for scientific workflows.
+            I completed my PhD in Design Engineering at Imperial in 2026 and
+            passed my viva with no corrections. Before Imperial, I worked on
+            computer vision and computational garment design.
           </p>
           <div className="profile-links">
             <a href={links.email}>Email <ExternalArrow /></a>
@@ -57,7 +60,7 @@ export default function Home() {
               <dt>Current</dt>
               <dd>
                 <a href={links.imperial} target="_blank" rel="noreferrer">
-                  PhD Candidate, Imperial
+                  Postdoctoral Research Associate, Imperial
                 </a>
               </dd>
             </div>
@@ -65,13 +68,13 @@ export default function Home() {
               <dt>Also</dt>
               <dd>
                 <a href={links.polaron} target="_blank" rel="noreferrer">
-                  LLM ML Engineer, Polaron
+                  LLM ML Engineer (20%), Polaron
                 </a>
               </dd>
             </div>
             <div>
               <dt>Research</dt>
-              <dd>LLMs · AI for Science · Agents</dd>
+              <dd>LLM alignment · Interpretability · AI for science</dd>
             </div>
             <div>
               <dt>Based in</dt>
